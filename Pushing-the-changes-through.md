@@ -1,6 +1,6 @@
 ### For IAG-webapp (site-sg.min)
 
-Fairly straightforward, you'll need to use one of the gulp tasks to compile the changes to the scss into the site.sg.min file. Once that files been updated it's just a regular push.
+Fairly straightforward, you'll need to use one of the gulp tasks to compile the scss changes into the site.sg.min file. Once that files been updated it's just a regular push.
 
 ### For stockport-styleguide (styles.min.css)
 
