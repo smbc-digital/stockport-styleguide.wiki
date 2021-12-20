@@ -19,7 +19,7 @@ Above is an example showing the .subitem-secondary class within the styles tab. 
 
 [[https://i.ibb.co/qd3ZNQ4/guidestyle.jpg]]
 
-Now to a slightly more labour intensive bit, it requires you to actually hover over the link in the styles tab. Above is a styles.min.css link for .secondary-item-body. Using the quick start we know styles.min is stockport-styleguide. The difficulty being here there's 2 possible branches of the styleguide it can be.
+Now to a more labour intensive bit, it requires you to actually hover over the link in the styles tab. Above is a styles.min.css link for .secondary-item-body. Using the quick start we know styles.min is stockport-styleguide. The difficulty being here there's 2 possible branches of the styleguide it can be.
 
 [[https://i.ibb.co/nQS5Mp3/v2style.jpg]]
 
