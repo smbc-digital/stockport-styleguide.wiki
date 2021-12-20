@@ -4,7 +4,9 @@ Fairly straightforward, you'll need to use one of the gulp tasks to compile the 
 
 ### For stockport-styleguide
 
-There's no need to compile anything when pushing the styleguide through, the changes are only needed to the scss. Note: when committing there's sometimes a lint error, this involves the tabbing index being a bit out of whack. To get past this, add a -n to your commit e.g. 'git commit -n -m "message"'
+There's no need to compile anything when pushing the styleguide through, the changes are only needed to the scss.
+
+Note: when committing there's sometimes a lint error, this involves the tabbing index being a bit out of whack. To get past this, add a -n to your commit e.g. 'git commit -n -m "message"'
 
 ### For stockportstyleguide
 
