@@ -26,7 +26,7 @@ Now to a more labour intensive bit, it requires you to actually hover over the l
 
 To figure out which one, if we hover over the styles.min link the popup url contains a 'v2'. Meaning its on the 'v2' branch of stockport-styleguide. If a styles.min link doesn't contain a 'v2', then it's handled by the 'master' branch.
 
-### For styleguide-sg-min or similar
+### For styleguide-sg.min
 
 [[https://i.ibb.co/tQ7KChN/styleguide.jpg]]
 
