@@ -1,4 +1,3 @@
-As of 2021, Stockport Council currently has around 794 different styleguides, so it's useful to to recognise where a particular piece of styling is being pulled in from. 
 ***
 For a quick guide of which is which:
 * site-sg.min = iag-webapp
