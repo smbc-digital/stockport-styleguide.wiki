@@ -12,9 +12,9 @@ The most straightforward way is using developer tools to select the intended ele
 
 ### For site-sg.min
 
-[[https://i.ibb.co/CHd6DRK/sitestyle.jpg]]
+[[https://i.ibb.co/2vNDyFQ/sitestyle.jpg]]
 
-Above is an example showing the .subitem-secondary class within the styles tab. The top right shows where that styling is being pulled in from. In this case it's the site-sg.min. If we look at our handy quick guide, we can figure out the class is handled within iag-webapp itself. Nice and straightforward.
+Above is an example showing the body within the styles tab. The top right shows where that styling is being pulled in from. In this case it's the site-sg.min. If we look at our handy quick guide, we can figure out the class is handled within iag-webapp itself. Nice and straightforward.
 
 ### For styles.min.css
 
@@ -25,6 +25,12 @@ Now to a more labour intensive bit, it requires you to actually hover over the l
 [[https://i.ibb.co/nQS5Mp3/v2style.jpg]]
 
 To figure out which one, if we hover over the styles.min link the popup url contains a 'v2'. Meaning its on the 'v2' branch of stockport-styleguide. If a styles.min link doesn't contain a 'v2', then it's handled by the 'master' branch.
+
+### For styleguide-sg-min or similar
+
+[[https://i.ibb.co/tQ7KChN/styleguide.jpg]]
+
+You're in trouble. 'styleguide' within the styles tab means it's a stockportstyleguide issue. This styleguide can be found on gitlab, and will require a work proxy connection to push and pull to.
 
 
 
