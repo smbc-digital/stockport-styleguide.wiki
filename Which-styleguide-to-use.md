@@ -1,11 +1,10 @@
 As of 2021, Stockport Council currently has around 794 different styleguides, so it's useful to to recognise where a particular piece of styling is being pulled in from. 
-
+***
 For a quick guide of which is which:
 * site-sg.min = iag-webapp
 * styles.min.css (**with** v2 in url) = stockport-styleguide (v2 branch)
 * styles.min.css (**no** v2 in url) = stockport-styleguide (master branch)
 * tbc
-
 ***
 ### But how can I figure it out?
 The most straightforward way is using developer tools to select the intended element and looking in the _styles_ tab.
