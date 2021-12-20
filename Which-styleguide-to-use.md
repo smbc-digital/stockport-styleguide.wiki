@@ -4,6 +4,7 @@ For a quick guide of which is which:
 * site-sg.min = iag-webapp
 * styles.min.css (**with** v2 in url) = stockport-styleguide (v2 branch)
 * styles.min.css (**no** v2 in url) = stockport-styleguide (master branch)
+* styleguide-sg-min = stockportstyleguide (gitlab)
 * tbc
 ***
 ### But how can I figure it out?
