@@ -3,6 +3,7 @@ As of 2021, Stockport Council currently has around 794 different styleguides, so
 For a quick guide of which is which:
 * site-sg.min = iag-webapp
 * styles.min.css = stockport-styleguide
+> a
 * tbc
 
 ***
@@ -13,7 +14,12 @@ The most straightforward way is using developer tools to select the intended ele
 Above is an example showing the .subitem-secondary class within the styles tab. The top right shows where that styling is being pulled in from. In this case it's the site-sg.min. If we look at our handy quick guide, we can figure out the class is handled within iag-webapp itself. Nice and straightforward.
 
 [[https://i.ibb.co/qd3ZNQ4/guidestyle.jpg]]
-Now a slighty more laboured bit. 
+
+Now to a slightly more labour intensive bit, it requires you to actually hover over the link in the styles tab. Above is a styles.min.css link for .secondary-item-body. Looking at the guide we can deduce it's styling from stockport-styleguide. The trick here being there's 2 possible branches of the styleguide it can be.
+
+[[https://i.ibb.co/nQS5Mp3/v2style.jpg]]
+If we hover over the styles.min link the popup url contains a 'v2'. Meaning its on the 'v2' branch of stockport-styleguide. If a styles.min link doesn't contain a 'v2', then it's handled by the 'master' branch.
+
 
 
 
