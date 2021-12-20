@@ -1,4 +1,5 @@
 - [Home](https://github.com/smbc-digital/stockport-styleguide/wiki)
 - [Which styleguide to use](https://github.com/smbc-digital/stockport-styleguide/wiki/Which-styleguide-to-use)
+- [Making the changes](https://github.com/smbc-digital/stockport-styleguide/wiki/Making-the-changes)
 - [Testing changes](https://github.com/smbc-digital/stockport-styleguide/wiki/Testing-changes-locally)
 - [Pushing changes](https://github.com/smbc-digital/stockport-styleguide/wiki/Pushing-the-changes-through)
