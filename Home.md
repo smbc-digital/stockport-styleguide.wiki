@@ -1,4 +1,4 @@
-Sometimes minor styling changes can take significantly longer than anticipated due to the hassle of figuring out where the styling is actually being pulled in from.
+As of 2021, Stockport Council currently has around 794 different styleguides, so it's useful to to recognise where a particular piece of styling is being pulled in from, how to test any changes locally, and push through any changes.
 
 - [Which styleguide to use](https://github.com/smbc-digital/stockport-styleguide/wiki/Which-styleguide-to-use)
 - [Testing changes](https://github.com/smbc-digital/stockport-styleguide/wiki/Testing-changes-locally)
