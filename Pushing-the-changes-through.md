@@ -15,5 +15,5 @@ See gitlab
 ### I've pushed my changes but they're not showing, no matter how many times I refresh the page!
 
 * Check TeamCity to make sure the changes have been built yet, it can take a while it's a beefy boy.
-* If it's built but still not showing try running the cache on TeamCity for the environment you're trying to test the changes in. They're under 'Lambdas'
+* If it's built but still not showing, try running the cache on TeamCity for the environment you're trying to test the changes in. They're under 'Lambdas'
 
