@@ -18,6 +18,7 @@ Above is an example showing the .subitem-secondary class within the styles tab. 
 Now to a slightly more labour intensive bit, it requires you to actually hover over the link in the styles tab. Above is a styles.min.css link for .secondary-item-body. Looking at the guide we can deduce it's styling from stockport-styleguide. The trick here being there's 2 possible branches of the styleguide it can be.
 
 [[https://i.ibb.co/nQS5Mp3/v2style.jpg]]
+
 If we hover over the styles.min link the popup url contains a 'v2'. Meaning its on the 'v2' branch of stockport-styleguide. If a styles.min link doesn't contain a 'v2', then it's handled by the 'master' branch.
 
 
