@@ -1,2 +1,3 @@
-- [Availability](https://github.com/smbc-digital/form-builder/wiki/Availability)
-- [Actions](https://github.com/smbc-digital/form-builder/wiki/Actions)
+- [Which branch to use](https://github.com/smbc-digital/stockport-styleguide/wiki/Which-branch-to-use)
+- [Testing-changes](https://github.com/smbc-digital/stockport-styleguide/wiki/Testing-changes-locally)
+- [Pushing-changes](https://github.com/smbc-digital/stockport-styleguide/wiki/Pushing-the-changes-through)
